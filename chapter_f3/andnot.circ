@@ -79,4 +79,275 @@
     <wire from="(80,150)" to="(200,150)"/>
     <wire from="(80,190)" to="(200,190)"/>
   </circuit>
+  <circuit name="ORgate_3">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="ORgate_3"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(190,160)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_0"/>
+    </comp>
+    <comp lib="0" loc="(190,200)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_1"/>
+    </comp>
+    <comp lib="0" loc="(190,220)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_2"/>
+    </comp>
+    <comp lib="0" loc="(390,200)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(270,180)" name="OR Gate"/>
+    <comp lib="1" loc="(350,200)" name="OR Gate"/>
+    <wire from="(190,160)" to="(220,160)"/>
+    <wire from="(190,200)" to="(220,200)"/>
+    <wire from="(190,220)" to="(300,220)"/>
+    <wire from="(270,180)" to="(300,180)"/>
+    <wire from="(350,200)" to="(390,200)"/>
+  </circuit>
+  <circuit name="ORgate_4">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="ORgate_4"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(300,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_0"/>
+    </comp>
+    <comp lib="0" loc="(300,310)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_1"/>
+    </comp>
+    <comp lib="0" loc="(300,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_2"/>
+    </comp>
+    <comp lib="0" loc="(300,390)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_3"/>
+    </comp>
+    <comp lib="0" loc="(710,310)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(670,310)" name="OR Gate"/>
+    <comp loc="(550,290)" name="ORgate_3"/>
+    <wire from="(300,290)" to="(330,290)"/>
+    <wire from="(300,310)" to="(330,310)"/>
+    <wire from="(300,330)" to="(330,330)"/>
+    <wire from="(300,390)" to="(580,390)"/>
+    <wire from="(550,290)" to="(620,290)"/>
+    <wire from="(580,330)" to="(580,390)"/>
+    <wire from="(580,330)" to="(620,330)"/>
+    <wire from="(670,310)" to="(710,310)"/>
+  </circuit>
+  <circuit name="ORgate_5">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="ORgate_5"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(180,270)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_0"/>
+    </comp>
+    <comp lib="0" loc="(180,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_1"/>
+    </comp>
+    <comp lib="0" loc="(180,310)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_2"/>
+    </comp>
+    <comp lib="0" loc="(180,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_3"/>
+    </comp>
+    <comp lib="0" loc="(180,390)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_4"/>
+    </comp>
+    <comp lib="0" loc="(520,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(500,290)" name="OR Gate"/>
+    <comp loc="(420,270)" name="ORgate_4"/>
+    <wire from="(180,270)" to="(200,270)"/>
+    <wire from="(180,290)" to="(200,290)"/>
+    <wire from="(180,310)" to="(200,310)"/>
+    <wire from="(180,330)" to="(200,330)"/>
+    <wire from="(180,390)" to="(430,390)"/>
+    <wire from="(420,270)" to="(450,270)"/>
+    <wire from="(430,310)" to="(430,390)"/>
+    <wire from="(430,310)" to="(450,310)"/>
+    <wire from="(500,290)" to="(520,290)"/>
+  </circuit>
+  <circuit name="ORgate_6">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="ORgate_6"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(210,310)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_0"/>
+    </comp>
+    <comp lib="0" loc="(210,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_1"/>
+    </comp>
+    <comp lib="0" loc="(210,350)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_2"/>
+    </comp>
+    <comp lib="0" loc="(210,370)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_3"/>
+    </comp>
+    <comp lib="0" loc="(210,390)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_4"/>
+    </comp>
+    <comp lib="0" loc="(210,450)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_5"/>
+    </comp>
+    <comp lib="0" loc="(580,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(540,330)" name="OR Gate"/>
+    <comp loc="(460,310)" name="ORgate_5"/>
+    <wire from="(210,310)" to="(240,310)"/>
+    <wire from="(210,330)" to="(240,330)"/>
+    <wire from="(210,350)" to="(240,350)"/>
+    <wire from="(210,370)" to="(240,370)"/>
+    <wire from="(210,390)" to="(240,390)"/>
+    <wire from="(210,450)" to="(470,450)"/>
+    <wire from="(460,310)" to="(490,310)"/>
+    <wire from="(470,350)" to="(470,450)"/>
+    <wire from="(470,350)" to="(490,350)"/>
+    <wire from="(540,330)" to="(580,330)"/>
+  </circuit>
+  <circuit name="ORgate_7">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="ORgate_7"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(250,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_0"/>
+    </comp>
+    <comp lib="0" loc="(250,350)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_1"/>
+    </comp>
+    <comp lib="0" loc="(250,370)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_2"/>
+    </comp>
+    <comp lib="0" loc="(250,390)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_3"/>
+    </comp>
+    <comp lib="0" loc="(250,410)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_4"/>
+    </comp>
+    <comp lib="0" loc="(250,430)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_5"/>
+    </comp>
+    <comp lib="0" loc="(250,480)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_6"/>
+    </comp>
+    <comp lib="0" loc="(660,350)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(620,350)" name="OR Gate"/>
+    <comp loc="(510,330)" name="ORgate_6"/>
+    <wire from="(250,330)" to="(290,330)"/>
+    <wire from="(250,350)" to="(290,350)"/>
+    <wire from="(250,370)" to="(290,370)"/>
+    <wire from="(250,390)" to="(290,390)"/>
+    <wire from="(250,410)" to="(290,410)"/>
+    <wire from="(250,430)" to="(290,430)"/>
+    <wire from="(250,480)" to="(540,480)"/>
+    <wire from="(510,330)" to="(570,330)"/>
+    <wire from="(540,370)" to="(540,480)"/>
+    <wire from="(540,370)" to="(570,370)"/>
+    <wire from="(620,350)" to="(660,350)"/>
+  </circuit>
+  <circuit name="ORgate_8">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="ORgate_8"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(280,220)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_0"/>
+    </comp>
+    <comp lib="0" loc="(280,240)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_1"/>
+    </comp>
+    <comp lib="0" loc="(280,260)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_2"/>
+    </comp>
+    <comp lib="0" loc="(280,280)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_3"/>
+    </comp>
+    <comp lib="0" loc="(280,300)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_4"/>
+    </comp>
+    <comp lib="0" loc="(280,320)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_5"/>
+    </comp>
+    <comp lib="0" loc="(280,340)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_6"/>
+    </comp>
+    <comp lib="0" loc="(280,400)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="In_7"/>
+    </comp>
+    <comp lib="0" loc="(670,240)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(640,240)" name="OR Gate"/>
+    <comp loc="(540,220)" name="ORgate_7"/>
+    <wire from="(280,220)" to="(320,220)"/>
+    <wire from="(280,240)" to="(320,240)"/>
+    <wire from="(280,260)" to="(320,260)"/>
+    <wire from="(280,280)" to="(320,280)"/>
+    <wire from="(280,300)" to="(320,300)"/>
+    <wire from="(280,320)" to="(320,320)"/>
+    <wire from="(280,340)" to="(320,340)"/>
+    <wire from="(280,400)" to="(560,400)"/>
+    <wire from="(540,220)" to="(590,220)"/>
+    <wire from="(560,260)" to="(560,400)"/>
+    <wire from="(560,260)" to="(590,260)"/>
+    <wire from="(640,240)" to="(670,240)"/>
+  </circuit>
 </project>
