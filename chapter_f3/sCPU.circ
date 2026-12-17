@@ -18,11 +18,11 @@
   <lib desc="#BFH-Praktika" name="9"/>
   <lib desc="#Input/Output-Extra" name="10"/>
   <lib desc="#Soc" name="11"/>
-  <lib desc="file#compare4bit.circ" name="12"/>
+  <lib desc="file#multi_selector.circ" name="12"/>
   <lib desc="file#cross_coupled_inverters.circ" name="13"/>
-  <lib desc="file#2to4dec.circ" name="14"/>
-  <lib desc="file#multi_selector.circ" name="15"/>
-  <lib desc="file#fulladder.circ" name="16"/>
+  <lib desc="file#fulladder.circ" name="14"/>
+  <lib desc="file#compare4bit.circ" name="15"/>
+  <lib desc="file#2to4dec.circ" name="16"/>
   <main name="ROM_8bit"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
@@ -381,7 +381,7 @@
     <comp lib="1" loc="(910,370)" name="AND Gate">
       <a name="size" val="30"/>
     </comp>
-    <comp lib="14" loc="(450,180)" name="dec4to16"/>
+    <comp lib="16" loc="(450,180)" name="dec4to16"/>
     <wire from="(1000,1240)" to="(1000,1260)"/>
     <wire from="(1000,1240)" to="(1220,1240)"/>
     <wire from="(1000,1260)" to="(1020,1260)"/>
@@ -1328,9 +1328,9 @@
     <comp lib="13" loc="(870,630)" name="DFF_EN"/>
     <comp lib="13" loc="(870,780)" name="DFF_EN"/>
     <comp lib="13" loc="(870,930)" name="DFF_EN"/>
-    <comp lib="14" loc="(520,410)" name="dec2to4"/>
-    <comp lib="14" loc="(540,1330)" name="dec2to4"/>
-    <comp lib="14" loc="(550,1790)" name="dec2to4"/>
+    <comp lib="16" loc="(520,410)" name="dec2to4"/>
+    <comp lib="16" loc="(540,1330)" name="dec2to4"/>
+    <comp lib="16" loc="(550,1790)" name="dec2to4"/>
     <wire from="(1000,1640)" to="(1010,1640)"/>
     <wire from="(1000,1760)" to="(1030,1760)"/>
     <wire from="(1000,1950)" to="(1000,2050)"/>
@@ -2251,7 +2251,7 @@
       <a name="label" val="En_RS"/>
       <a name="type" val="output"/>
     </comp>
-    <comp lib="15" loc="(790,360)" name="multi_bit_selector"/>
+    <comp lib="12" loc="(790,360)" name="multi_bit_selector"/>
     <wire from="(490,360)" to="(570,360)"/>
     <wire from="(490,380)" to="(570,380)"/>
     <wire from="(490,400)" to="(570,400)"/>
@@ -2289,18 +2289,20 @@
       <a name="value" val="0x0"/>
     </comp>
     <comp lib="1" loc="(1560,1070)" name="OR Gate"/>
-    <comp lib="12" loc="(2990,510)" name="compare_4bit"/>
+    <comp lib="12" loc="(2150,270)" name="multi_bit_selector"/>
+    <comp lib="12" loc="(2150,590)" name="multi_bit_selector">
+      <a name="label" val="RD_control"/>
+    </comp>
+    <comp lib="12" loc="(400,550)" name="multi_bit_selector"/>
     <comp lib="13" loc="(750,550)" name="register_4bit">
       <a name="label" val="PC"/>
     </comp>
-    <comp lib="14" loc="(1390,690)" name="dec2to4">
+    <comp lib="14" loc="(1100,280)" name="Ripple_Carry_Adder"/>
+    <comp lib="14" loc="(2990,260)" name="Ripple_Carry_Adder"/>
+    <comp lib="15" loc="(2990,510)" name="compare_4bit"/>
+    <comp lib="16" loc="(1390,690)" name="dec2to4">
       <a name="label" val="decoder"/>
     </comp>
-    <comp lib="15" loc="(2150,270)" name="multi_bit_selector"/>
-    <comp lib="15" loc="(2150,590)" name="multi_bit_selector"/>
-    <comp lib="15" loc="(400,550)" name="multi_bit_selector"/>
-    <comp lib="16" loc="(1100,280)" name="Ripple_Carry_Adder"/>
-    <comp lib="16" loc="(2990,260)" name="Ripple_Carry_Adder"/>
     <comp loc="(1100,550)" name="ROM_8bit">
       <a name="label" val="ROM"/>
     </comp>
@@ -2501,8 +2503,8 @@
     <wire from="(2150,310)" to="(2160,310)"/>
     <wire from="(2150,330)" to="(2150,510)"/>
     <wire from="(2150,510)" to="(2370,510)"/>
-    <wire from="(2150,590)" to="(2370,590)"/>
-    <wire from="(2150,610)" to="(2370,610)"/>
+    <wire from="(2150,590)" to="(2230,590)"/>
+    <wire from="(2150,610)" to="(2260,610)"/>
     <wire from="(2150,630)" to="(2370,630)"/>
     <wire from="(2150,800)" to="(2240,800)"/>
     <wire from="(2150,820)" to="(2250,820)"/>
@@ -2515,16 +2517,22 @@
     <wire from="(2170,550)" to="(2370,550)"/>
     <wire from="(2180,270)" to="(2180,570)"/>
     <wire from="(2180,570)" to="(2370,570)"/>
+    <wire from="(2230,590)" to="(2230,600)"/>
+    <wire from="(2230,600)" to="(2300,600)"/>
     <wire from="(2240,690)" to="(2240,800)"/>
     <wire from="(2240,690)" to="(2370,690)"/>
     <wire from="(2250,670)" to="(2250,820)"/>
     <wire from="(2250,670)" to="(2370,670)"/>
+    <wire from="(2260,590)" to="(2260,610)"/>
+    <wire from="(2260,590)" to="(2370,590)"/>
     <wire from="(2270,710)" to="(2270,770)"/>
     <wire from="(2270,710)" to="(2370,710)"/>
     <wire from="(2270,770)" to="(2270,880)"/>
     <wire from="(2270,770)" to="(2370,770)"/>
     <wire from="(2290,650)" to="(2290,1030)"/>
     <wire from="(2290,650)" to="(2370,650)"/>
+    <wire from="(2300,600)" to="(2300,610)"/>
+    <wire from="(2300,610)" to="(2370,610)"/>
     <wire from="(2310,750)" to="(2310,840)"/>
     <wire from="(2310,750)" to="(2370,750)"/>
     <wire from="(2330,730)" to="(2330,860)"/>
