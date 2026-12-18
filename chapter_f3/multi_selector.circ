@@ -196,4 +196,195 @@
     <wire from="(670,510)" to="(710,510)"/>
     <wire from="(670,600)" to="(710,600)"/>
   </circuit>
+  <circuit name="triple_selector">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="triple_selector"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(1230,600)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(570,430)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="S0"/>
+    </comp>
+    <comp lib="0" loc="(570,450)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="S1"/>
+    </comp>
+    <comp lib="0" loc="(570,470)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="D0"/>
+    </comp>
+    <comp lib="0" loc="(570,490)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="D1"/>
+    </comp>
+    <comp lib="0" loc="(570,640)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="D2"/>
+    </comp>
+    <comp loc="(1190,600)" name="selector"/>
+    <comp loc="(910,450)" name="selector"/>
+    <wire from="(1190,600)" to="(1230,600)"/>
+    <wire from="(570,430)" to="(620,430)"/>
+    <wire from="(570,450)" to="(600,450)"/>
+    <wire from="(570,470)" to="(690,470)"/>
+    <wire from="(570,490)" to="(690,490)"/>
+    <wire from="(570,640)" to="(970,640)"/>
+    <wire from="(600,450)" to="(600,600)"/>
+    <wire from="(600,600)" to="(970,600)"/>
+    <wire from="(620,430)" to="(620,450)"/>
+    <wire from="(620,450)" to="(690,450)"/>
+    <wire from="(910,450)" to="(940,450)"/>
+    <wire from="(940,450)" to="(940,620)"/>
+    <wire from="(940,620)" to="(970,620)"/>
+  </circuit>
+  <circuit name="multi_triple_selector">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="multi_triple_selector"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(1030,1110)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q2"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(1030,1400)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q3"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(1030,520)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q0"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(1030,810)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q1"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(510,520)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="S0"/>
+    </comp>
+    <comp lib="0" loc="(510,540)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="S1"/>
+    </comp>
+    <comp lib="0" loc="(510,560)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A0"/>
+    </comp>
+    <comp lib="0" loc="(510,580)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A1"/>
+    </comp>
+    <comp lib="0" loc="(510,600)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A2"/>
+    </comp>
+    <comp lib="0" loc="(510,620)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A3"/>
+    </comp>
+    <comp lib="0" loc="(510,660)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="B0"/>
+    </comp>
+    <comp lib="0" loc="(510,680)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="B1"/>
+    </comp>
+    <comp lib="0" loc="(510,700)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="B2"/>
+    </comp>
+    <comp lib="0" loc="(510,720)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="B3"/>
+    </comp>
+    <comp lib="0" loc="(510,760)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="C0"/>
+    </comp>
+    <comp lib="0" loc="(510,780)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="C1"/>
+    </comp>
+    <comp lib="0" loc="(510,800)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="C2"/>
+    </comp>
+    <comp lib="0" loc="(510,820)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="C3"/>
+    </comp>
+    <comp loc="(940,1110)" name="triple_selector"/>
+    <comp loc="(940,1400)" name="triple_selector"/>
+    <comp loc="(940,520)" name="triple_selector"/>
+    <comp loc="(940,810)" name="triple_selector"/>
+    <wire from="(510,520)" to="(680,520)"/>
+    <wire from="(510,540)" to="(700,540)"/>
+    <wire from="(510,560)" to="(720,560)"/>
+    <wire from="(510,580)" to="(650,580)"/>
+    <wire from="(510,600)" to="(610,600)"/>
+    <wire from="(510,620)" to="(570,620)"/>
+    <wire from="(510,660)" to="(660,660)"/>
+    <wire from="(510,680)" to="(640,680)"/>
+    <wire from="(510,700)" to="(600,700)"/>
+    <wire from="(510,720)" to="(560,720)"/>
+    <wire from="(510,760)" to="(670,760)"/>
+    <wire from="(510,780)" to="(630,780)"/>
+    <wire from="(510,800)" to="(590,800)"/>
+    <wire from="(510,820)" to="(550,820)"/>
+    <wire from="(550,1480)" to="(720,1480)"/>
+    <wire from="(550,820)" to="(550,1480)"/>
+    <wire from="(560,1460)" to="(720,1460)"/>
+    <wire from="(560,720)" to="(560,1460)"/>
+    <wire from="(570,1440)" to="(720,1440)"/>
+    <wire from="(570,620)" to="(570,1440)"/>
+    <wire from="(590,1190)" to="(720,1190)"/>
+    <wire from="(590,800)" to="(590,1190)"/>
+    <wire from="(600,1170)" to="(720,1170)"/>
+    <wire from="(600,700)" to="(600,1170)"/>
+    <wire from="(610,1150)" to="(720,1150)"/>
+    <wire from="(610,600)" to="(610,1150)"/>
+    <wire from="(630,780)" to="(630,890)"/>
+    <wire from="(630,890)" to="(720,890)"/>
+    <wire from="(640,680)" to="(640,870)"/>
+    <wire from="(640,870)" to="(720,870)"/>
+    <wire from="(650,580)" to="(650,850)"/>
+    <wire from="(650,850)" to="(720,850)"/>
+    <wire from="(660,580)" to="(660,660)"/>
+    <wire from="(660,580)" to="(720,580)"/>
+    <wire from="(670,600)" to="(670,760)"/>
+    <wire from="(670,600)" to="(720,600)"/>
+    <wire from="(680,1110)" to="(680,1400)"/>
+    <wire from="(680,1110)" to="(720,1110)"/>
+    <wire from="(680,1400)" to="(720,1400)"/>
+    <wire from="(680,520)" to="(680,810)"/>
+    <wire from="(680,520)" to="(720,520)"/>
+    <wire from="(680,810)" to="(680,1110)"/>
+    <wire from="(680,810)" to="(720,810)"/>
+    <wire from="(700,1130)" to="(700,1420)"/>
+    <wire from="(700,1130)" to="(720,1130)"/>
+    <wire from="(700,1420)" to="(720,1420)"/>
+    <wire from="(700,540)" to="(700,830)"/>
+    <wire from="(700,540)" to="(720,540)"/>
+    <wire from="(700,830)" to="(700,1130)"/>
+    <wire from="(700,830)" to="(720,830)"/>
+    <wire from="(940,1110)" to="(1030,1110)"/>
+    <wire from="(940,1400)" to="(1030,1400)"/>
+    <wire from="(940,520)" to="(1030,520)"/>
+    <wire from="(940,810)" to="(1030,810)"/>
+  </circuit>
 </project>

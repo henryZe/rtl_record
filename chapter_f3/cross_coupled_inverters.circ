@@ -544,4 +544,103 @@
     <wire from="(780,240)" to="(780,330)"/>
     <wire from="(780,330)" to="(1100,330)"/>
   </circuit>
+  <circuit name="register_we">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="register_we"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(1020,300)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q2"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(1080,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="D3"/>
+    </comp>
+    <comp lib="0" loc="(110,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="D0"/>
+    </comp>
+    <comp lib="0" loc="(110,160)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="WE"/>
+    </comp>
+    <comp lib="0" loc="(110,240)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="CLK"/>
+    </comp>
+    <comp lib="0" loc="(1340,320)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q3"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(400,280)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q0"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(450,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="D1"/>
+    </comp>
+    <comp lib="0" loc="(710,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q1"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(760,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="D2"/>
+    </comp>
+    <comp loc="(1000,200)" name="DFF_EN"/>
+    <comp loc="(1320,200)" name="DFF_EN"/>
+    <comp loc="(380,200)" name="DFF_EN"/>
+    <comp loc="(690,200)" name="DFF_EN"/>
+    <wire from="(1000,200)" to="(1010,200)"/>
+    <wire from="(1010,200)" to="(1010,300)"/>
+    <wire from="(1010,300)" to="(1020,300)"/>
+    <wire from="(1080,140)" to="(1100,140)"/>
+    <wire from="(1080,160)" to="(1080,220)"/>
+    <wire from="(1080,220)" to="(1100,220)"/>
+    <wire from="(110,140)" to="(160,140)"/>
+    <wire from="(110,160)" to="(140,160)"/>
+    <wire from="(110,240)" to="(150,240)"/>
+    <wire from="(1100,140)" to="(1100,200)"/>
+    <wire from="(1100,240)" to="(1100,330)"/>
+    <wire from="(1320,200)" to="(1330,200)"/>
+    <wire from="(1330,200)" to="(1330,320)"/>
+    <wire from="(1330,320)" to="(1340,320)"/>
+    <wire from="(140,160)" to="(140,220)"/>
+    <wire from="(140,160)" to="(450,160)"/>
+    <wire from="(140,220)" to="(160,220)"/>
+    <wire from="(150,240)" to="(150,330)"/>
+    <wire from="(150,240)" to="(160,240)"/>
+    <wire from="(150,330)" to="(470,330)"/>
+    <wire from="(160,140)" to="(160,200)"/>
+    <wire from="(380,200)" to="(390,200)"/>
+    <wire from="(390,200)" to="(390,280)"/>
+    <wire from="(390,280)" to="(400,280)"/>
+    <wire from="(450,140)" to="(470,140)"/>
+    <wire from="(450,160)" to="(450,220)"/>
+    <wire from="(450,160)" to="(760,160)"/>
+    <wire from="(450,220)" to="(470,220)"/>
+    <wire from="(470,140)" to="(470,200)"/>
+    <wire from="(470,240)" to="(470,330)"/>
+    <wire from="(470,330)" to="(780,330)"/>
+    <wire from="(690,200)" to="(700,200)"/>
+    <wire from="(700,200)" to="(700,290)"/>
+    <wire from="(700,290)" to="(710,290)"/>
+    <wire from="(760,140)" to="(780,140)"/>
+    <wire from="(760,160)" to="(1080,160)"/>
+    <wire from="(760,160)" to="(760,220)"/>
+    <wire from="(760,220)" to="(780,220)"/>
+    <wire from="(780,140)" to="(780,200)"/>
+    <wire from="(780,240)" to="(780,330)"/>
+    <wire from="(780,330)" to="(1100,330)"/>
+  </circuit>
 </project>
